@@ -1,0 +1,2 @@
+# python_deeplearning-and-llm
+pythonによってディープラーニングの構築やLLMなどを学ぶためのリポジトリになる
